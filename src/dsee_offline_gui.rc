@@ -1,0 +1,22 @@
+#pragma code_page(65001)
+
+101 ICON "dsee_upsample.ico"
+
+102 MENU
+BEGIN
+    POPUP "文件(&F)"
+    BEGIN
+        MENUITEM "选择音频…", 1
+        MENUITEM "打开默认输出文件夹", 1010
+        MENUITEM SEPARATOR
+        MENUITEM "Music Center 安装目录…", 1014
+        MENUITEM "自动查找 Music Center", 1015
+    END
+    POPUP "帮助(&H)"
+    BEGIN
+        MENUITEM "使用说明", 1011
+        MENUITEM "GitHub 项目", 1012
+        MENUITEM SEPARATOR
+        MENUITEM "关于 DSEE HX", 1013
+    END
+END

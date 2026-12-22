@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.25)
+project(DseeHx LANGUAGES CXX)
+
+add_executable(dsee_offline_gui WIN32 src/dsee_offline_gui.cpp src/dsee_offline_gui.rc)
+add_executable(dsee_offline_graph src/dsee_offline_graph.cpp)
+set_property(SOURCE src/dsee_offline_gui.rc APPEND PROPERTY OBJECT_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src/dsee_upsample.ico")
+
+foreach(target dsee_offline_gui dsee_offline_graph)
+  target_compile_features(${target} PRIVATE cxx_std_20)
+  target_compile_definitions(${target} PRIVATE UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
+  if(MSVC)
+    target_compile_options(${target} PRIVATE /utf-8 /W4 /permissive-)
+  endif()
+endforeach()
+target_link_libraries(dsee_offline_gui PRIVATE comdlg32)
