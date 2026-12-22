@@ -514,13 +514,13 @@ LRESULT CALLBACK wnd(HWND h,UINT m,WPARAM w,LPARAM l){
         L"使用说明",MB_OK|MB_ICONINFORMATION);
       break;
     case 1012:
-      if(reinterpret_cast<INT_PTR>(ShellExecuteW(h,L"open",L"https://github.com/TiercelX/DSEE-HX",nullptr,nullptr,SW_SHOWNORMAL))<=32){
-        MessageBoxW(h,L"无法打开浏览器。项目地址为 https://github.com/TiercelX/DSEE-HX",L"GitHub 项目",MB_OK|MB_ICONWARNING);
+      if(reinterpret_cast<INT_PTR>(ShellExecuteW(h,L"open",L"https://github.com/TiercelX/DSEE-HX-Offline-Upsampler",nullptr,nullptr,SW_SHOWNORMAL))<=32){
+        MessageBoxW(h,L"无法打开浏览器。项目地址为 https://github.com/TiercelX/DSEE-HX-Offline-Upsampler",L"GitHub 项目",MB_OK|MB_ICONWARNING);
       }
       break;
     case 1013:
       MessageBoxW(h,L"DSEE HX 离线音频升频\n\n通过本机的 Sony Music Center DSEE HX 滤镜处理音频，输出 FLAC、WAV 或 ALAC。",
-        L"关于 DSEE HX",MB_OK|MB_ICONINFORMATION);
+        L"关于 DSEE HX 离线升频",MB_OK|MB_ICONINFORMATION);
       break;
     case 1014: if(!running)choose_music_center(h); break;
     case 1015:
@@ -604,7 +604,7 @@ int WINAPI wWinMain(HINSTANCE hi,HINSTANCE,LPWSTR,int){
   RECT work_area{};
   SystemParametersInfoW(SPI_GETWORKAREA,0,&work_area,0);
   const int width=frame.right-frame.left,height=frame.bottom-frame.top;
-  main_window=CreateWindowW(c.lpszClassName,L"DSEE HX",window_style,
+  main_window=CreateWindowW(c.lpszClassName,L"DSEE HX 离线升频",window_style,
     work_area.left+std::max(0L,(work_area.right-work_area.left-width)/2),
     work_area.top+std::max(0L,(work_area.bottom-work_area.top-height)/2),
     width,height,nullptr,menu,hi,nullptr);

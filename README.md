@@ -1,4 +1,4 @@
-# DSEE HX
+# DSEE HX 离线升频
 
 Windows 离线音频升频工具。通过 Sony Music Center 的 DSEE HX 滤镜处理音频，输出
 FLAC、WAV 或 ALAC。双击即可使用。

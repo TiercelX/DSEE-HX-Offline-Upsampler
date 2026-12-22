@@ -17,6 +17,6 @@ BEGIN
         MENUITEM "使用说明", 1011
         MENUITEM "GitHub 项目", 1012
         MENUITEM SEPARATOR
-        MENUITEM "关于 DSEE HX", 1013
+        MENUITEM "关于 DSEE HX 离线升频", 1013
     END
 END
