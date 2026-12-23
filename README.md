@@ -93,10 +93,9 @@ powershell -ExecutionPolicy Bypass -File scripts/package-release.ps1
 
 最后一条命令把可运行文件复制到忽略提交的 `build-x86/package-offline` 目录，原有
 `dist` 下的音频和日志可以留在原处。仓库及打包结果不包含
-Sony 二进制、音乐、抓包、转换成品、日志或本机配置。
+Sony 二进制、原始音频、转换成品、日志或本机配置。
 
 ## 证据边界
 
 离线 graph 成功、生成 WAV 或协商出 176.4/192 kHz 32-bit PCM，只能证明相应
-执行和格式层成立。它们不能单独证明 DSEE 的听感改善、32 位有效信息量，也不能
-代替 USB 端点或模拟输出证据。
+执行和格式层成立。听感改善和有效位深需要分别验证。
